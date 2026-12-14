@@ -11,7 +11,7 @@ It is written in plain English, with the section number shown for every legal cl
 ## Chapters
 
 - [x] Day 1: [Chapter 1, Why India Needed a Data Protection Law](chapters/chapter-01.pdf)
-- [ ] Day 2: Chapter 2, The Three Phases
+- [x] Day 2: [Chapter 2, The Three Phases](chapters/chapter-02.pdf)
 - [ ] Day 3: Chapter 3, Key Definitions in Plain Words
 - [ ] Day 4: Chapter 4, Notice and Consent
 - [ ] Day 5: Chapter 5, Legitimate Uses
