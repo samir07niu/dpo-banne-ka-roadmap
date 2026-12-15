@@ -12,7 +12,7 @@ It is written in plain English, with the section number shown for every legal cl
 
 - [x] Day 1: [Chapter 1, Why India Needed a Data Protection Law](chapters/chapter-01.pdf)
 - [x] Day 2: [Chapter 2, The Three Phases](chapters/chapter-02.pdf)
-- [ ] Day 3: Chapter 3, Key Definitions in Plain Words
+- [x] Day 3: [Chapter 3, Key Definitions in Plain Words](chapters/chapter-03.pdf)
 - [ ] Day 4: Chapter 4, Notice and Consent
 - [ ] Day 5: Chapter 5, Legitimate Uses
 - [ ] Day 6: Chapter 6, General Obligations of a Data Fiduciary
