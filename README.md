@@ -14,7 +14,7 @@ It is written in plain English, with the section number shown for every legal cl
 - [x] Day 2: [Chapter 2, The Three Phases](chapters/chapter-02.pdf)
 - [x] Day 3: [Chapter 3, Key Definitions in Plain Words](chapters/chapter-03.pdf)
 - [x] Day 4: [Chapter 4, Notice and Consent](chapters/chapter-04.pdf)
-- [ ] Day 5: Chapter 5, Legitimate Uses
+- [x] Day 5: [Chapter 5, Legitimate Uses](chapters/chapter-05.pdf)
 - [ ] Day 6: Chapter 6, General Obligations of a Data Fiduciary
 - [ ] Day 7: Chapter 7, Children's Data
 - [ ] Day 8: Chapter 8, Significant Data Fiduciary and the DPO
