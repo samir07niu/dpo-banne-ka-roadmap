@@ -16,7 +16,7 @@ It is written in plain English, with the section number shown for every legal cl
 - [x] Day 4: [Chapter 4, Notice and Consent](chapters/chapter-04.pdf)
 - [x] Day 5: [Chapter 5, Legitimate Uses](chapters/chapter-05.pdf)
 - [x] Day 6: [Chapter 6, General Obligations of a Data Fiduciary](chapters/chapter-06.pdf)
-- [ ] Day 7: Chapter 7, Children's Data
+- [x] Day 7: [Chapter 7, Children's Data](chapters/chapter-07.pdf)
 - [ ] Day 8: Chapter 8, Significant Data Fiduciary and the DPO
 - [ ] Day 9: Chapter 9, Rights of the Data Principal
 - [ ] Day 10: Chapter 10, Duties of the Data Principal
