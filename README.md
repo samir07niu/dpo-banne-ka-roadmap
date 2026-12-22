@@ -19,7 +19,7 @@ It is written in plain English, with the section number shown for every legal cl
 - [x] Day 7: [Chapter 7, Children's Data](chapters/chapter-07.pdf)
 - [x] Day 8: [Chapter 8, Significant Data Fiduciary and the DPO](chapters/chapter-08.pdf)
 - [x] Day 9: [Chapter 9, Rights of the Data Principal](chapters/chapter-09.pdf)
-- [ ] Day 10: Chapter 10, Duties of the Data Principal
+- [x] Day 10: [Chapter 10, Duties of the Data Principal](chapters/chapter-10.pdf)
 - [ ] Day 11: Chapter 11, Transfers, Exemptions, Board and Penalties
 - [ ] Day 12: Chapter 12, What a DPO Actually Does
 - [ ] Day 13: Chapter 13, Compliance Roadmap to 13 May 2027
